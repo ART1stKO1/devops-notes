@@ -1840,6 +1840,8 @@ sudo unattended-upgrade --dry-run --debug
 
 С Windows мы проверяем живое подключение через ssh vm-lab. Открываем новую сессию и ищем в подробном выводе Authenticated ... using "publickey". Эта строка подтверждает, каким способом прошёл вход. Помни, что ssh -G vm-lab показывает параметры клиента, а sshd -T — параметры сервера.
 
+sudo journalctl -u apt-daily-upgrade.service --utc --since '2026-12-12 06:10:00 UTC' --until '2026-12-12 06:15:00 UTC' --no-pager Узнать, чем завершился запуск apt-daily-upgrade.service около 06:11 UTC. 
+
 ### Порт — есть ли служба, разрешён ли трафик, доступна ли она с Windows
 
 | Проверка | Какой вопрос закрывает |
